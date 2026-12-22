@@ -90,7 +90,7 @@ const Hero = () => {
                             </Button>
                         </a>
                         <a
-                            href="https://drive.google.com/file/d/1ZTZIAxq12akN5yVyoPcZAjrHKeBu_nD0/view?usp=sharing"
+                            href="https://drive.google.com/file/d/1ZRhPigcY8ovWM0P58yJVN7GT3OlACEM4/view?usp=sharing"
                             target="_blank"
                             rel="noopener noreferrer"
                         >
@@ -160,10 +160,9 @@ const Hero = () => {
                 </div>
             </div>
 
-            {/* Skills */}
-            <div id="skills" className="mt-10 w-full">
-                <h1 className="text-2xl font-bold   mb-5">Skills</h1>
-                {/* map the skills */}
+            {/* old Skills */}
+            {/* <div id="skills" className="mt-10 w-full">
+                <h1 className="text-2xl font-bold   mb-5">Skills</h1>                
                 <div className="grid grid-col-1 gap-2 lg:grid-cols-4 space-x-5">
                     {skills.map((item, i) => {
                         return (
@@ -174,7 +173,6 @@ const Hero = () => {
                             >
                                 {iconMap[item.id]}
                                 <h1 className="text-lg font-medium">{item.heading}</h1>
-                                {/* <p className="text-sm text-[#0a169a]">{item.desc}</p> */}
                                 <ul className="list-disc list-inside text-sm text-[#0a169a] space-y-1">
                                     {item.desc.map((point, idx) => (
                                         <li key={idx}>{point}</li>
@@ -184,7 +182,92 @@ const Hero = () => {
                         )
                     })}
                 </div>
-            </div>
+            </div> */}
+
+            {/* Skills */}
+            <section
+                id="skills"
+                className="mt-1 w-full rounded-2xl border border-slate-200 bg-white px-6 py-8 shadow-sm sm:px-8 lg:px-10 lg:py-10"
+            >
+                <div className="mb-8 flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
+                    <div>
+                        <h2 className="text-2xl font-bold tracking-tight sm:text-3xl">
+                            Skills &amp; Tech Stack
+                        </h2>
+                        <p className="mt-2 max-w-2xl text-sm leading-6 text-slate-600">
+                            Full-stack engineering across modern interfaces, scalable APIs,
+                            relational and document databases, and collaborative Git workflows.
+                        </p>
+                    </div>
+
+                    <p className="shrink-0 text-xs font-mono text-slate-500">
+                        <span className="mr-2 inline-block size-2 rounded-full bg-blue-600" />
+                        {skills.length} core disciplines
+                    </p>
+                </div>
+
+                <div className="grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-12">
+                    {/* at big screen 12 column but based on id giving the occupying the column eg id with 3 givig it 5 columns, id with 4 7 columns, rest both with id 1 and 2 6 columns - half half */}
+                    {skills.map((item, i) => (
+                        <article
+                            key={item.id}
+                            className={`flex h-full flex-col rounded-xl border border-slate-200 bg-white p-5 transition-shadow hover:shadow-md ${item.id === 3
+                                    ? "lg:col-span-5"
+                                    : item.id === 4
+                                        ? "lg:col-span-7"
+                                        : "lg:col-span-6"
+                                }`}
+                            data-aos="fade-up"
+                            data-aos-anchor-placement="top-center"
+                            data-aos-delay={`${i * 100}`}
+                        >
+                            <div className="flex items-center gap-3">
+                                <div
+                                    className={`flex size-10 shrink-0 items-center justify-center rounded-xl ${item.id === 1
+                                            ? "bg-blue-50"
+                                            : item.id === 2
+                                                ? "bg-emerald-50"
+                                                : item.id === 3
+                                                    ? "bg-violet-50"
+                                                    : "bg-amber-50"
+                                        }`}
+                                    aria-hidden="true"
+                                >
+                                    {iconMap[item.id]}
+                                </div>
+
+                                <div>
+                                    <h3 className="font-semibold leading-tight">{item.heading}</h3>
+                                    <p className="mt-1 text-xs font-mono text-slate-500">
+                                        {item.subtitle}
+                                    </p>
+                                </div>
+                            </div>
+
+                            <p className="mt-4 text-sm leading-6 text-slate-600">
+                                {item.summary}
+                            </p>
+
+                            <div className="mt-5 border-t border-slate-100 pt-3">
+                                <ul className="flex flex-wrap gap-2">
+                                    {item.technologies.map((technology) => (
+                                        <li
+                                            key={technology}
+                                            className={`rounded-md px-2.5 py-1 text-xs font-mono ${technology.includes("Learning") ||
+                                                    technology.includes("Exploring")
+                                                    ? "border border-blue-200 bg-blue-50 text-blue-700"
+                                                    : "bg-slate-100 text-slate-700"
+                                                }`}
+                                        >
+                                            {technology}
+                                        </li>
+                                    ))}
+                                </ul>
+                            </div>
+                        </article>
+                    ))}
+                </div>
+            </section>
 
 
             {/* Experience */}

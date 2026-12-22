@@ -41,7 +41,7 @@ export const projects = [
   },
 ];
 
-export const skills = [
+export const Oldskills = [
   {
     id: 1,
     heading: "Frontend Development",
@@ -81,6 +81,71 @@ export const skills = [
       "Experienced in team workflows—branching, pull requests, and version tracking that make collaboration feel like choreography",
       "I genuinely enjoy the rhythm of good teamwork—reviewing code, resolving merge conflicts, and watching features come together",
       "And yes, I do check my GitHub heat map more often than I check the weather—because green squares are the real forecast 🌱😄",
+    ],
+  },
+];
+
+export const skills = [
+  {
+    id: 1,
+    heading: "Frontend Development",
+    subtitle: "UI Architecture & State",
+    summary:
+      "Crafting responsive interfaces with component-driven frameworks, utility-first styling, predictable state management, and polished interactions.",
+    technologies: [
+      "React",
+      "Next.js",
+      "Angular",
+      "Vite",
+      "Tailwind CSS",
+      "Zustand",
+      "Context API",
+      "Custom Hooks",
+    ],
+  },
+  {
+    id: 2,
+    heading: "Backend Development",
+    subtitle: "APIs, Auth & Integrations",
+    summary:
+      "Building server-side applications, REST APIs, authentication flows, and integrations with payment and cloud services.",
+    technologies: [
+      "Node.js",
+      "Express.js",
+      "Java Spring Boot",
+      "REST APIs",
+      "Auth & RBAC",
+      "Payment Gateways",
+      "Docker (Learning)",
+    ],
+  },
+  {
+    id: 3,
+    heading: "Database Management",
+    subtitle: "Relational & Document Stores",
+    summary:
+      "Designing relational schemas and flexible document models with a focus on data integrity and query performance.",
+    technologies: [
+      "MySQL",
+      "MsSQL",
+      "MongoDB",
+      "Schema Design",
+      "SQL Procedures (Exploring)",
+    ],
+  },
+  {
+    id: 4,
+    heading: "Version Control & Workflow",
+    subtitle: "Collaboration & Code Quality",
+    summary:
+      "Keeping codebases organized through structured branching, pull requests, thoughtful reviews, and collaborative workflows.",
+    technologies: [
+      "Git",
+      "GitHub",
+      "Branching Strategies",
+      "Pull Requests",
+      "Code Review",
+      "Merge Resolution",
     ],
   },
 ];
