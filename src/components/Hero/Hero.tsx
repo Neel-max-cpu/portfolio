@@ -509,7 +509,7 @@ const Hero = () => {
                         and I&apos;ll get back to you as soon as I can.
                     </p>
 
-                    <div className="mt-6 rounded-2xl border border-slate-200 bg-white p-5">
+                    <div className="mt-6 rounded-2xl border border-slate-300 bg-white p-5">
                         <p className="flex items-center gap-2 font-medium">
                             <span className="size-2 rounded-full bg-blue-600" />
                             Open to full-stack opportunities
@@ -519,7 +519,7 @@ const Hero = () => {
                         </p>
                     </div>
 
-                    <div className="mt-6 border-t border-slate-200 pt-4">
+                    <div className="mt-6 border-t border-slate-300 pt-4">
                         <p className="mb-3 text-xs font-mono text-slate-500">Elsewhere</p>
                         <div className="flex flex-wrap gap-x-6 gap-y-3">
                             <a
@@ -553,7 +553,7 @@ const Hero = () => {
                 <form
                     action={process.env.NEXT_PUBLIC_FORM}
                     method="POST"
-                    className="rounded-2xl border border-slate-200 bg-white p-5 sm:p-8"
+                    className="rounded-2xl border border-slate-300 bg-white p-5 sm:p-8"
                     onSubmit={handleSubmit}
                 >
                     <label htmlFor="contact-email" className="text-sm font-medium">
@@ -581,11 +581,11 @@ const Hero = () => {
 
                     <Button
                         type="submit"
-                        className="mt-5 bg-black px-5 py-5 text-white shadow-sm hover:cursor-pointer hover:bg-slate-800 hover:shadow-md disabled:cursor-not-allowed disabled:opacity-70"
+                        className="mt-5 bg-[#fac638] px-5 py-5 text-slate-900 shadow-sm hover:cursor-pointer hover:bg-[#fac638] hover:shadow-xl hover:translate-y-[-3px] disabled:cursor-not-allowed disabled:opacity-70"
                         disabled={loading}
                     >
                         {loading ? "Sending..." : "Send Message"}
-                        <ArrowUpRight className="ml-1 size-4" />
+                        <Rocket className="ml-1 size-4" />
                     </Button>
                 </form>
             </section>
