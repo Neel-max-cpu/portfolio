@@ -9,9 +9,21 @@ export const projects = [
       "Features: users, roles, hotel/flight data, bookings, and transactions.",
       "Containerized with Docker and deployed on Render.",
       "Authentication using JWT with OTP-based signup.",
-      "Payment integration with Razorpay."
+      "Payment integration with Razorpay.",
     ],
     url: "https://github.com/Neel-max-cpu/travelApp.git",
+    category: "Full-Stack Travel Platform",
+    summary:
+      "Travel booking platform managing users, hotel and flight, bookings, and transactions data. Secured with JWT and OTP authentication, integrated with Razorpay, and containerized with docker for deployment.",
+    technologies: [
+      "Next.js",
+      "Java Spring Boot",
+      "MySQL",
+      "JWT + OTP",
+      "Razorpay",
+      "Docker",
+    ],
+    meta: "Deployed on Render & Vercel",
   },
   {
     id: 2,
@@ -22,9 +34,20 @@ export const projects = [
       "Implemented an AI evaluation pipeline with PDF parsing, skill normalization, match scoring, and explainable hiring recommendations.",
       "Designed an interactive dashboard featuring resume/JD upload, skill gap analysis, match percentage visualization, and qualification verdicts.",
       "Optimized backend processing by normalizing extracted skills and streamlining inference requests, improving analysis consistency and response time.",
-      "Deployed the full-stack application using Next.js frontend and Node.js/Express backend with Gemini API integration for scalable AI-powered evaluations."
+      "Deployed the full-stack application using Next.js frontend and Node.js/Express backend with Gemini API integration for scalable AI-powered evaluations.",
     ],
     url: "https://github.com/Neel-max-cpu/Resume-Analyzer.git",
+    category: "RAG Document Assistant",
+    summary:
+      "Compares resumes against job descriptions using PDF parsing, LLM-based skill normalization, and semantic matching. Includes an interactive dashboard with skill-gap analysis and explainable results.",
+    technologies: [
+      "Next.js",
+      "Node.js",
+      "Express.js",
+      "Gemini API",
+      "PDF Parsing",
+    ],
+    meta: "LLM-powered analysis",
   },
   {
     id: 3,
@@ -35,9 +58,20 @@ export const projects = [
       "Frontend built using Angular, Tailwind CSS, and PrimeNG for responsive, modular UI.",
       "Questions fetched in real-time from Open Trivia DB via REST APIs.",
       "Supports multiple genres including General Knowledge, Science, History, and more.",
-      "Flexible quiz formats: multiple choice, true/false, difficulty selection, which is then again timed challenges."
-    ],  
+      "Flexible quiz formats: multiple choice, true/false, difficulty selection, which is then again timed challenges.",
+    ],
     url: "https://github.com/Neel-max-cpu/QuizApp-Angular.git",
+    category: "Interactive Frontend App",
+    summary:
+      "Timed quiz experience with dynamic question flow across General Knowledge, Science, History, and more. Fetches live questions via REST APIs and supports multiple-choice and true/false formats.",
+    technologies: [
+      "Angular",
+      "Tailwind CSS",
+      "PrimeNG",
+      "Open Trivia DB",
+      "REST APIs",
+    ],
+    meta: "Timed challenges",
   },
 ];
 
@@ -50,7 +84,6 @@ export const Oldskills = [
       "Styling with precision and flair via Tailwind CSS—leveraging global utility classes and custom themes for scalable design systems",
       "Familiar with state management, with tools like Zustand, Context API, and custom hooks—ensuring fluid user interactions and predictable data flow",
       "Obsessed with the little details—from hover states to micro-interactions, I love adding those subtle touches that make users smile and interfaces feel alive 😉",
-      
     ],
   },
   {
@@ -60,7 +93,7 @@ export const Oldskills = [
       "Developing scalable server-side applications with Node.js, Express.js, and Java Spring Boot",
       "Strong understanding of RESTful APIs, authentication, and authorization",
       "Integration of third-party services like payment gateways and cloud storage",
-      "Currently learning Docker to make deployments smoother and more consistent—no more “it works on my machine” moments 😆😅"
+      "Currently learning Docker to make deployments smoother and more consistent—no more “it works on my machine” moments 😆😅",
     ],
   },
   {
@@ -150,55 +183,54 @@ export const skills = [
   },
 ];
 
-
-export const timeline =[
+export const timeline = [
   {
-    id:1,
-    date:"April 2025 - Present",
-    title:"Software Developer",
-    subtitle:"Novus Hi-Tech, Gurugram",
+    id: 1,
+    date: "April 2025 - Present",
+    title: "Software Developer",
+    subtitle: "Novus Hi-Tech, Gurugram",
     icon: "work",
   },
   {
-    id:2,
-    date:"2023-2025",
-    title:"Bhai Parmanand DSEU Shakarpur Campus-II, Delhi",
-    subtitle:"MCA - Masters Of Computer Application",
+    id: 2,
+    date: "2023-2025",
+    title: "Bhai Parmanand DSEU Shakarpur Campus-II, Delhi",
+    subtitle: "MCA - Masters Of Computer Application",
     icon: "graduation",
   },
   {
-    id:3,
-    date:"April 2024 - July 2024",
-    title:"Teaching Assistant At Coding Ninjas",
-    subtitle:"Coding Ninjas, Remote",
+    id: 3,
+    date: "April 2024 - July 2024",
+    title: "Teaching Assistant At Coding Ninjas",
+    subtitle: "Coding Ninjas, Remote",
     icon: "work",
   },
   {
-    id:4,
-    date:"April 2024 - May 2024",
-    title:"Backend Internship",
-    subtitle:"Bhai Parmanand DSEU Shakarpur Campus-II, Delhi",
+    id: 4,
+    date: "April 2024 - May 2024",
+    title: "Backend Internship",
+    subtitle: "Bhai Parmanand DSEU Shakarpur Campus-II, Delhi",
     icon: "work",
   },
   {
-    id:5,
-    date:"2020-2023",
-    title:"Darrang College, Tezpur",
-    subtitle:"BSc. in Maths with Honours",
+    id: 5,
+    date: "2020-2023",
+    title: "Darrang College, Tezpur",
+    subtitle: "BSc. in Maths with Honours",
     icon: "graduation",
   },
   {
-    id:6,
-    date:"2018-2020",
-    title:"Darrang College, Tezpur",
-    subtitle:"Higer Secondary, 12",
+    id: 6,
+    date: "2018-2020",
+    title: "Darrang College, Tezpur",
+    subtitle: "Higer Secondary, 12",
     icon: "school",
   },
   {
-    id:7,
-    date:"2008-2018",
-    title:"Don Bosco High School, Tezpur",
-    subtitle:"Schooling, 10",
+    id: 7,
+    date: "2008-2018",
+    title: "Don Bosco High School, Tezpur",
+    subtitle: "Schooling, 10",
     icon: "school",
   },
-]
+];
